@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Novix Teams — a small software team building free browser tools and games</title>
+<meta name="description" content="Novix Teams is a five-person remote software team based in Vietnam. We build free, no-sign-up browser games and tools: Survival Angler, CozoGames, TrustyMath, ChancePop, MaestroKit, RollGuild, StagShot and Hands Up Board.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23233a5e'/%3E%3Cpath d='M18 46V18h6l16 18V18h6v28h-6L24 28v18z' fill='%23fff'/%3E%3C/svg%3E">
+<meta property="og:title" content="Novix Teams">
+<meta property="og:description" content="A small remote software team building free browser games and tools.">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"Novix Teams","description":"A small remote software team based in Vietnam that builds free browser games and tools.","address":{"@type":"PostalAddress","addressCountry":"VN"},"numberOfEmployees":{"@type":"QuantitativeValue","value":5},
+"owns":[{"@type":"WebSite","name":"Survival Angler","url":"https://survivalangler.com/"},{"@type":"WebSite","name":"CozoGames","url":"https://cozogames.com/"},{"@type":"WebSite","name":"TrustyMath","url":"https://trustymath.com/"},{"@type":"WebSite","name":"ChancePop","url":"https://chancepop.com/"},{"@type":"WebSite","name":"MaestroKit","url":"https://maestrokit.com/"},{"@type":"WebSite","name":"RollGuild","url":"https://rollguild.com/"},{"@type":"WebSite","name":"StagShot","url":"https://stagshot.com/"},{"@type":"WebSite","name":"Hands Up Board","url":"https://handsupboard.com/"}]}
+</script>
+<style>
+:root{--ink:#1d2433;--soft:#5b6476;--line:#e4e7ee;--bg:#f7f8fb;--card:#fff;--brand:#233a5e;--accent:#e8743b}
+*{box-sizing:border-box}
+body{margin:0;font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--bg)}
+a{color:var(--brand)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+header.top{background:var(--brand);color:#fff}
+header.top .wrap{display:flex;align-items:center;gap:12px;height:64px}
+.logo{width:34px;height:34px}
+header.top b{font-size:19px;letter-spacing:.2px}
+header.top nav{margin-left:auto;display:flex;gap:20px;font-size:15px}
+header.top nav a{color:#dfe7f5;text-decoration:none}
+header.top nav a:hover{color:#fff}
+.hero{background:linear-gradient(180deg,var(--brand) 0,#2f4c78 100%);color:#fff;padding:56px 0 64px}
+.hero h1{font-size:clamp(30px,4.6vw,46px);line-height:1.15;margin:0 0 16px;max-width:780px}
+.hero p{font-size:19px;color:#dfe7f5;max-width:700px;margin:0}
+.facts{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.facts span{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:6px 14px;font-size:14px}
+section{padding:56px 0 8px}
+h2{font-size:28px;margin:0 0 8px}
+.lead{color:var(--soft);margin:0 0 26px;max-width:720px}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.prod h3{margin:0 0 4px;font-size:18px}
+.prod h3 a{text-decoration:none}
+.prod small{color:var(--soft);font-size:13px}
+.prod p{margin:8px 0 0;font-size:15px;color:#3a4254}
+.tag{display:inline-block;font-size:12px;font-weight:600;color:var(--accent);text-transform:uppercase;letter-spacing:.6px}
+.person{display:flex;gap:14px;align-items:flex-start}
+.person svg{flex:0 0 56px}
+.person h3{margin:2px 0 0;font-size:17px}
+.person .role{color:var(--accent);font-size:14px;font-weight:600}
+.person p{margin:6px 0 0;font-size:15px;color:#3a4254}
+.note{font-size:14px;color:var(--soft);margin-top:14px}
+.cols{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.cols h3{margin:0 0 6px;font-size:18px}
+.cols p,.cols li{font-size:15.5px;color:#3a4254}
+.cols ul{padding-left:20px;margin:6px 0 0}
+table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:15px}
+td,th{padding:10px 14px;border-bottom:1px solid var(--line);text-align:left}
+th{background:#eef1f6;font-size:13px;text-transform:uppercase;letter-spacing:.5px;color:var(--soft)}
+footer{margin-top:64px;padding:28px 0 40px;border-top:1px solid var(--line);color:var(--soft);font-size:14px}
+.team{grid-template-columns:repeat(auto-fill,minmax(180px,1fr))}
+.person{flex-direction:column;gap:10px}
+.person svg{flex:0 0 auto}
+.cols{grid-template-columns:repeat(2,1fr)}
+@media (min-width:980px){.team{grid-template-columns:repeat(5,1fr)}.cols{grid-template-columns:repeat(4,1fr)}}
+@media (max-width:640px){.cols{grid-template-columns:1fr}.team{grid-template-columns:1fr 1fr}}
+@media (max-width:640px){header.top nav{display:none}.hero{padding:40px 0 48px}section{padding:44px 0 4px}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <svg class="logo" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#fff" fill-opacity=".14"/><path d="M18 46V18h6l16 18V18h6v28h-6L24 28v18z" fill="#fff"/></svg>
+  <b>Novix Teams</b>
+  <nav><a href="#products">Products</a><a href="#team">Team</a><a href="#how">How we work</a><a href="#contact">Contact</a></nav>
+</div></header>
+
+<div class="hero"><div class="wrap">
+  <h1>We build free browser games and tools that work the moment the page opens.</h1>
+  <p>Novix Teams is a small remote software team based in Vietnam. Each of our products is its own website with its own name, but the same five people design, build, test and look after all of them.</p>
+  <div class="facts"><span>5 people</span><span>Remote, based in Vietnam</span><span>8 products</span><span>No sign-up on any of them</span></div>
+</div></div>
+
+<main class="wrap">
+<section id="products">
+  <h2>Our products</h2>
+  <p class="lead">Every product runs in the browser on phones and computers, with no download and no account needed. Most of them launched in late 2026, so they are young sites and we are still improving them every week.</p>
+  <div class="grid">
+    <div class="card prod"><span class="tag">Game</span><h3><a href="https://survivalangler.com/">Survival Angler</a></h3><small>Launched November 2026</small><p>A fishing survival game: read the water, land 64 species and 14 lake legends, and fish with up to 64 anglers on the same map.</p></div>
+    <div class="card prod"><span class="tag">Game</span><h3><a href="https://stagshot.com/">StagShot</a></h3><small>Launched December 2026</small><p>A 3D hunting game in the browser: deer, bow and duck hunting, solo or in online co-op rooms of up to 16 hunters.</p></div>
+    <div class="card prod"><span class="tag">Games</span><h3><a href="https://cozogames.com/">CozoGames</a></h3><small>Launched December 2026</small><p>Classic solitaire, card, board, logic and word games, with computer opponents at several levels and printable score sheets.</p></div>
+    <div class="card prod"><span class="tag">Calculators</span><h3><a href="https://trustymath.com/">TrustyMath</a></h3><small>Launched December 2026</small><p>Calculators for school, home projects, pay, health and money that show their working and cite official sources.</p></div>
+    <div class="card prod"><span class="tag">Tests &amp; tools</span><h3><a href="https://chancepop.com/">ChancePop</a></h3><small>Launched December 2026</small><p>Quick online tests and random tools: reaction time, typing, wheel spinner, coin flip and party games for groups.</p></div>
+    <div class="card prod"><span class="tag">Music tools</span><h3><a href="https://maestrokit.com/">MaestroKit</a></h3><small>Launched December 2026</small><p>Metronome, tuners, piano, drum machine, chord finder and ear training for musicians and students.</p></div>
+    <div class="card prod"><span class="tag">Tabletop RPG</span><h3><a href="https://rollguild.com/">RollGuild</a></h3><small>Launched December 2026</small><p>Tools for 5e players and game masters: a 3D dice roller, party rooms, an initiative tracker and generators.</p></div>
+    <div class="card prod"><span class="tag">Group tools</span><h3><a href="https://handsupboard.com/">Hands Up Board</a></h3><small>Launched December 2026</small><p>Sign-up sheets, potluck lists, seating charts and availability polls: one link for the whole group.</p></div>
+  </div>
+</section>
+
+<section id="team">
+  <h2>The team</h2>
+  <p class="lead">Five people, working remotely. We use first names and an initial on our sites, and illustrated avatars instead of photos.</p>
+  <div class="grid team">
+    <div class="card person"><svg width="56" height="56" viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="28" fill="#233a5e"/><text x="28" y="35" text-anchor="middle" font-size="20" font-weight="700" fill="#fff" font-family="system-ui">MT</text></svg><div><h3>Minh T.</h3><div class="role">Team lead</div><p>Decides what we build next and gives the final yes before anything goes live.</p></div></div>
+    <div class="card person"><svg width="56" height="56" viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="28" fill="#e8743b"/><text x="28" y="35" text-anchor="middle" font-size="20" font-weight="700" fill="#fff" font-family="system-ui">LP</text></svg><div><h3>Lan P.</h3><div class="role">Content &amp; community</div><p>Edits the guides and help text, checks sources and dates, handles corrections and runs our community channels.</p></div></div>
+    <div class="card person"><svg width="56" height="56" viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="28" fill="#2e8b6e"/><text x="28" y="35" text-anchor="middle" font-size="20" font-weight="700" fill="#fff" font-family="system-ui">KN</text></svg><div><h3>Khoa N.</h3><div class="role">Developer · games</div><p>Builds our games and their online rooms.</p></div></div>
+    <div class="card person"><svg width="56" height="56" viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="28" fill="#7a5bb5"/><text x="28" y="35" text-anchor="middle" font-size="20" font-weight="700" fill="#fff" font-family="system-ui">HL</text></svg><div><h3>Huy L.</h3><div class="role">Developer · tools</div><p>Builds the calculators, tests and music tools, and the automated tests behind them.</p></div></div>
+    <div class="card person"><svg width="56" height="56" viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="28" fill="#3b7dc4"/><text x="28" y="35" text-anchor="middle" font-size="20" font-weight="700" fill="#fff" font-family="system-ui">DV</text></svg><div><h3>Duc V.</h3><div class="role">Developer · web apps &amp; servers</div><p>Builds the group and tabletop apps, and keeps the servers running.</p></div></div>
+  </div>
+</section>
+
+<section id="how">
+  <h2>How we work</h2>
+  <p class="lead">Five people cannot hand-write hundreds of pages, so we want to be clear about how our sites are made.</p>
+  <div class="cols">
+    <div class="card"><h3>We use AI assistants</h3><p>We use AI coding and writing assistants to help write code and first drafts of help text and guides. People on the team decide what to build, set the rules and numbers, and decide what is published.</p></div>
+    <div class="card"><h3>Everything is tested</h3><p>Formulas, game rules and limits are covered by automated tests, and pages are checked in a real browser with screenshots before they go live. A page cannot be published while its tests fail.</p></div>
+    <div class="card"><h3>Sources are named</h3><p>Pages about money, tax, health or official rules cite the official source and show the date they were last checked. We are software developers, not accountants, doctors or lawyers, and our pages say so.</p></div>
+    <div class="card"><h3>What we never do</h3><ul><li>Invent experts, reviewers, testimonials or ratings.</li><li>Claim tests or devices we did not use.</li><li>Change a page's date without changing the page.</li></ul></div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p class="lead">Each product has its own contact page, so your message reaches the person who works on it. If you find a mistake, tell us there and we will fix it.</p>
+  <table>
+    <tr><th>Product</th><th>Contact</th></tr>
+    <tr><td>Survival Angler</td><td><a href="https://survivalangler.com/contact/">survivalangler.com/contact</a></td></tr>
+    <tr><td>StagShot</td><td><a href="mailto:support@stagshot.com">support@stagshot.com</a></td></tr>
+    <tr><td>CozoGames</td><td><a href="https://cozogames.com/contact/">cozogames.com/contact</a></td></tr>
+    <tr><td>TrustyMath</td><td><a href="https://trustymath.com/contact/">trustymath.com/contact</a></td></tr>
+    <tr><td>ChancePop</td><td><a href="https://chancepop.com/contact/">chancepop.com/contact</a></td></tr>
+    <tr><td>MaestroKit</td><td><a href="https://maestrokit.com/contact/">maestrokit.com/contact</a></td></tr>
+    <tr><td>RollGuild</td><td><a href="https://rollguild.com/contact/">rollguild.com/contact</a></td></tr>
+    <tr><td>Hands Up Board</td><td><a href="https://handsupboard.com/contact/">handsupboard.com/contact</a></td></tr>
+  </table>
+</section>
+</main>
+
+<footer><div class="wrap">© 2026 Novix Teams · Remote team based in Vietnam · This page was last updated on 30 December 2026.</div></footer>
+</body>
+</html>
