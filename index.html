@@ -5,134 +5,281 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Novix Teams — a small software team building free browser tools and games</title>
 <meta name="description" content="Novix Teams is a five-person remote software team based in Vietnam. We build free, no-sign-up browser games and tools: Survival Angler, CozoGames, TrustyMath, ChancePop, MaestroKit, RollGuild, StagShot and Hands Up Board.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23233a5e'/%3E%3Cpath d='M18 46V18h6l16 18V18h6v28h-6L24 28v18z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="canonical" href="https://novixteams.github.io/">
+<meta name="theme-color" content="#0b1324">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23ff8a4c'/%3E%3Cstop offset='1' stop-color='%23e0533a'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%230b1324'/%3E%3Cpath d='M18 46V18h6.5l15 17.5V18H46v28h-6.5l-15-17.5V46z' fill='url(%23g)'/%3E%3C/svg%3E">
 <meta property="og:title" content="Novix Teams">
 <meta property="og:description" content="A small remote software team building free browser games and tools.">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://novixteams.github.io/">
+<meta property="og:image" content="https://novixteams.github.io/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Organization","name":"Novix Teams","description":"A small remote software team based in Vietnam that builds free browser games and tools.","address":{"@type":"PostalAddress","addressCountry":"VN"},"numberOfEmployees":{"@type":"QuantitativeValue","value":5},
+{"@context":"https://schema.org","@type":"Organization","name":"Novix Teams","url":"https://novixteams.github.io/","description":"A small remote software team based in Vietnam that builds free browser games and tools.","address":{"@type":"PostalAddress","addressCountry":"VN"},"numberOfEmployees":{"@type":"QuantitativeValue","value":5},
 "owns":[{"@type":"WebSite","name":"Survival Angler","url":"https://survivalangler.com/"},{"@type":"WebSite","name":"CozoGames","url":"https://cozogames.com/"},{"@type":"WebSite","name":"TrustyMath","url":"https://trustymath.com/"},{"@type":"WebSite","name":"ChancePop","url":"https://chancepop.com/"},{"@type":"WebSite","name":"MaestroKit","url":"https://maestrokit.com/"},{"@type":"WebSite","name":"RollGuild","url":"https://rollguild.com/"},{"@type":"WebSite","name":"StagShot","url":"https://stagshot.com/"},{"@type":"WebSite","name":"Hands Up Board","url":"https://handsupboard.com/"}]}
 </script>
 <style>
-:root{--ink:#1d2433;--soft:#5b6476;--line:#e4e7ee;--bg:#f7f8fb;--card:#fff;--brand:#233a5e;--accent:#e8743b}
+:root{
+  --ink:#0f172a;--ink-2:#334155;--soft:#64748b;--line:#e5e8ef;--bg:#fbfbfd;--card:#fff;
+  --night:#0b1324;--night-2:#111c33;--accent:#f26b3a;--accent-2:#ff9a5c;
+  --radius:18px;--shadow:0 1px 2px rgba(15,23,42,.04),0 8px 24px -12px rgba(15,23,42,.12);
+  --shadow-hover:0 2px 4px rgba(15,23,42,.05),0 24px 48px -20px rgba(15,23,42,.28);
+}
 *{box-sizing:border-box}
-body{margin:0;font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--bg)}
-a{color:var(--brand)}
-.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
-header.top{background:var(--brand);color:#fff}
-header.top .wrap{display:flex;align-items:center;gap:12px;height:64px}
-.logo{width:34px;height:34px}
-header.top b{font-size:19px;letter-spacing:.2px}
-header.top nav{margin-left:auto;display:flex;gap:20px;font-size:15px}
-header.top nav a{color:#dfe7f5;text-decoration:none}
-header.top nav a:hover{color:#fff}
-.hero{background:linear-gradient(180deg,var(--brand) 0,#2f4c78 100%);color:#fff;padding:56px 0 64px}
-.hero h1{font-size:clamp(30px,4.6vw,46px);line-height:1.15;margin:0 0 16px;max-width:780px}
-.hero p{font-size:19px;color:#dfe7f5;max-width:700px;margin:0}
-.facts{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
-.facts span{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:6px 14px;font-size:14px}
-section{padding:56px 0 8px}
-h2{font-size:28px;margin:0 0 8px}
-.lead{color:var(--soft);margin:0 0 26px;max-width:720px}
-.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
-.prod h3{margin:0 0 4px;font-size:18px}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;font:16.5px/1.65 ui-sans-serif,-apple-system,"Segoe UI Variable Text","Segoe UI",Inter,Roboto,"Helvetica Neue",Arial,sans-serif;color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+a{color:inherit}
+img{display:block;max-width:100%}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+.skip{position:absolute;left:-999px;top:8px;background:#fff;color:var(--ink);padding:8px 14px;border-radius:8px;z-index:100}
+.skip:focus{left:12px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+
+/* header */
+.top{position:sticky;top:0;z-index:50;background:rgba(11,19,36,.78);backdrop-filter:saturate(160%) blur(14px);-webkit-backdrop-filter:saturate(160%) blur(14px);border-bottom:1px solid rgba(255,255,255,.07)}
+.top .wrap{display:flex;align-items:center;gap:12px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:700;font-size:17px;letter-spacing:-.01em}
+.brand svg{width:32px;height:32px}
+.top nav{margin-left:auto;display:flex;align-items:center;gap:6px;font-size:14.5px}
+.top nav a{color:#c3cde0;text-decoration:none;padding:7px 12px;border-radius:999px;transition:color .15s,background .15s}
+.top nav a:hover{color:#fff;background:rgba(255,255,255,.07)}
+.top nav a.cta{color:#fff;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.14);margin-left:6px}
+.top nav a.cta:hover{background:rgba(255,255,255,.16)}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:var(--night);color:#fff;padding:96px 0 0;margin-top:-64px;padding-top:160px}
+.hero::before{content:"";position:absolute;inset:0;background:
+  radial-gradient(600px 340px at 82% 18%,rgba(242,107,58,.28),transparent 70%),
+  radial-gradient(700px 420px at 8% 0%,rgba(76,110,245,.25),transparent 70%);pointer-events:none}
+.hero::after{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:56px 56px;-webkit-mask-image:radial-gradient(ellipse 80% 70% at 50% 20%,#000 30%,transparent 80%);mask-image:radial-gradient(ellipse 80% 70% at 50% 20%,#000 30%,transparent 80%);pointer-events:none}
+.hero .wrap{position:relative;z-index:1}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;letter-spacing:.02em;color:#ffd2bd;background:rgba(242,107,58,.12);border:1px solid rgba(242,107,58,.3);padding:6px 13px 6px 10px;border-radius:999px}
+.eyebrow i{width:7px;height:7px;border-radius:50%;background:var(--accent-2);box-shadow:0 0 0 4px rgba(255,154,92,.2)}
+.hero h1{font-size:clamp(36px,6vw,66px);line-height:1.04;letter-spacing:-.035em;font-weight:800;margin:22px 0 22px;max-width:900px}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--accent-2),var(--accent) 60%,#e8508a);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.sub{font-size:clamp(17px,1.6vw,19.5px);line-height:1.6;color:#b8c3d8;max-width:680px;margin:0}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.btn{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:15.5px;text-decoration:none;padding:12px 20px;border-radius:12px;transition:transform .15s,box-shadow .15s,background .15s}
+.btn.primary{background:linear-gradient(180deg,var(--accent-2),var(--accent));color:#fff;box-shadow:0 8px 24px -8px rgba(242,107,58,.6),inset 0 1px 0 rgba(255,255,255,.25)}
+.btn.primary:hover{transform:translateY(-1px);box-shadow:0 12px 28px -8px rgba(242,107,58,.7),inset 0 1px 0 rgba(255,255,255,.25)}
+.btn.ghost{color:#e2e8f3;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14)}
+.btn.ghost:hover{background:rgba(255,255,255,.12)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);margin-top:64px;border-top:1px solid rgba(255,255,255,.1)}
+.stats div{padding:26px 0 30px}
+.stats div+div{padding-left:28px;border-left:1px solid rgba(255,255,255,.1)}
+.stats b{display:block;font-size:clamp(26px,3vw,34px);font-weight:750;letter-spacing:-.02em;line-height:1.1}
+.stats span{display:block;color:#93a0b8;font-size:14px;margin-top:6px}
+
+/* sections */
+section{padding:104px 0 0}
+.head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px 40px;margin-bottom:40px}
+.kicker{font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin:0 0 12px}
+h2{font-size:clamp(30px,3.6vw,42px);line-height:1.1;letter-spacing:-.03em;font-weight:780;margin:0}
+.lead{color:var(--soft);margin:0;max-width:520px;font-size:16.5px}
+
+/* filter */
+.filters{display:flex;gap:6px;background:#eef0f5;padding:4px;border-radius:12px;margin-bottom:24px;width:max-content;max-width:100%;overflow-x:auto}
+.filters button{font:inherit;font-size:14px;font-weight:600;color:var(--ink-2);background:none;border:0;padding:7px 14px;border-radius:9px;cursor:pointer;white-space:nowrap}
+.filters button[aria-pressed="true"]{background:#fff;color:var(--ink);box-shadow:0 1px 3px rgba(15,23,42,.12)}
+
+/* products */
+.products{display:grid;gap:22px;grid-template-columns:repeat(auto-fill,minmax(258px,1fr))}
+.prod{position:relative;display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s,border-color .2s}
+.prod:hover{transform:translateY(-3px);box-shadow:var(--shadow-hover);border-color:#d6dbe5}
+.prod[hidden]{display:none}
+.shot{position:relative;aspect-ratio:16/10;background:#e9edf3;overflow:hidden;border-bottom:1px solid var(--line)}
+.shot img{width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.prod:hover .shot img{transform:scale(1.035)}
+.body{display:flex;flex-direction:column;gap:8px;padding:18px 20px 20px;flex:1}
+.meta{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.tag{white-space:nowrap;font-size:11px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;padding:3px 9px;border-radius:999px}
+.tag.game{color:#c2410c;background:#fff1e8}
+.tag.tool{color:#4338ca;background:#eef0ff}
+.date{font-size:12.5px;color:var(--soft);white-space:nowrap}
+.prod h3{margin:2px 0 0;font-size:19px;letter-spacing:-.015em;line-height:1.25}
 .prod h3 a{text-decoration:none}
-.prod small{color:var(--soft);font-size:13px}
-.prod p{margin:8px 0 0;font-size:15px;color:#3a4254}
-.tag{display:inline-block;font-size:12px;font-weight:600;color:var(--accent);text-transform:uppercase;letter-spacing:.6px}
-.person{display:flex;gap:14px;align-items:flex-start}
-.person svg{flex:0 0 56px}
-.person h3{margin:2px 0 0;font-size:17px}
-.person .role{color:var(--accent);font-size:14px;font-weight:600}
-.person p{margin:6px 0 0;font-size:15px;color:#3a4254}
-.note{font-size:14px;color:var(--soft);margin-top:14px}
-.cols{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
-.cols h3{margin:0 0 6px;font-size:18px}
-.cols p,.cols li{font-size:15.5px;color:#3a4254}
-.cols ul{padding-left:20px;margin:6px 0 0}
-table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:15px}
-td,th{padding:10px 14px;border-bottom:1px solid var(--line);text-align:left}
-th{background:#eef1f6;font-size:13px;text-transform:uppercase;letter-spacing:.5px;color:var(--soft)}
-footer{margin-top:64px;padding:28px 0 40px;border-top:1px solid var(--line);color:var(--soft);font-size:14px}
-.team{grid-template-columns:repeat(auto-fill,minmax(180px,1fr))}
-.person{flex-direction:column;gap:10px}
-.person svg{flex:0 0 auto}
-.cols{grid-template-columns:repeat(2,1fr)}
-@media (min-width:980px){.team{grid-template-columns:repeat(5,1fr)}.cols{grid-template-columns:repeat(4,1fr)}}
-@media (max-width:640px){.cols{grid-template-columns:1fr}.team{grid-template-columns:1fr 1fr}}
-@media (max-width:640px){header.top nav{display:none}.hero{padding:40px 0 48px}section{padding:44px 0 4px}}
+.prod h3 a::after{content:"";position:absolute;inset:0;z-index:1}
+.prod p{margin:0;font-size:14.8px;line-height:1.6;color:var(--ink-2)}
+.visit{margin-top:auto;padding-top:10px;display:flex;align-items:center;gap:6px;font-size:14px;font-weight:600;color:var(--ink)}
+.visit svg{transition:transform .2s}
+.prod:hover .visit{color:var(--accent)}
+.prod:hover .visit svg{transform:translateX(3px)}
+.note{display:flex;gap:10px;align-items:flex-start;margin-top:26px;font-size:14.5px;color:var(--soft);max-width:760px}
+.note svg{flex:0 0 18px;margin-top:3px;color:var(--accent)}
+
+/* team */
+.team{display:grid;gap:18px;grid-template-columns:repeat(5,1fr)}
+.person{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:26px 22px 24px;box-shadow:var(--shadow)}
+.avatar{width:64px;height:64px;border-radius:20px;display:grid;place-items:center;color:#fff;font-weight:750;font-size:21px;letter-spacing:.02em;margin-bottom:18px;box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 10px 20px -10px var(--c)}
+.person h3{margin:0;font-size:18px;letter-spacing:-.01em}
+.role{display:block;color:var(--accent);font-size:13.5px;font-weight:650;margin-top:2px}
+.person p{margin:12px 0 0;font-size:14.6px;line-height:1.6;color:var(--ink-2)}
+
+/* how we work */
+.how{background:var(--night);color:#fff;border-radius:28px;padding:64px 56px;position:relative;overflow:hidden}
+.how::before{content:"";position:absolute;width:520px;height:520px;right:-160px;top:-220px;background:radial-gradient(closest-side,rgba(242,107,58,.22),transparent);pointer-events:none}
+.how .lead{color:#9eabc2}
+.how h2{color:#fff}
+.principles{display:grid;gap:1px;grid-template-columns:repeat(4,1fr);background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.09);border-radius:18px;overflow:hidden;position:relative}
+.principles > div{background:var(--night-2);padding:28px 26px}
+.icon{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:rgba(242,107,58,.13);color:var(--accent-2);margin-bottom:18px}
+.principles h3{margin:0 0 8px;font-size:17.5px;letter-spacing:-.01em}
+.principles p,.principles li{font-size:14.6px;line-height:1.62;color:#b3bfd3;margin:0}
+.principles ul{list-style:none;padding:0;margin:0;display:grid;gap:9px}
+.principles li{display:flex;gap:9px}
+.principles li::before{content:"";flex:0 0 14px;height:14px;margin-top:4px;background:no-repeat center/14px url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ff9a5c' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='M6 6l12 12M18 6L6 18'/%3E%3C/svg%3E")}
+
+/* contact */
+.contacts{display:grid;gap:12px;grid-template-columns:repeat(4,1fr)}
+.contacts a{display:flex;align-items:center;justify-content:space-between;gap:10px;text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;transition:border-color .15s,box-shadow .15s}
+.contacts a:hover{border-color:#cfd5e0;box-shadow:var(--shadow)}
+.contacts b{display:block;font-size:15.5px;letter-spacing:-.01em}
+.contacts small{display:block;color:var(--soft);font-size:13px;margin-top:1px;word-break:break-all}
+.contacts svg{flex:0 0 auto;color:#94a3b8;transition:color .15s,transform .15s}
+.contacts a:hover svg{color:var(--accent);transform:translate(2px,-2px)}
+
+/* footer */
+footer{margin-top:112px;border-top:1px solid var(--line);background:#fff}
+footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;padding-top:30px;padding-bottom:36px;font-size:14px;color:var(--soft)}
+footer .brand{color:var(--ink);font-size:15.5px}
+footer .brand svg{width:26px;height:26px}
+
+@media (max-width:1060px){
+  .team{grid-template-columns:repeat(3,1fr)}
+  .principles,.contacts{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:760px){
+  .top nav a:not(.cta){display:none}
+  .hero{padding-top:128px}
+  .stats{grid-template-columns:1fr 1fr;margin-top:48px}
+  .stats div{padding:20px 0 22px}
+  .stats div+div{padding-left:0;border-left:0}
+  .stats div:nth-child(even){padding-left:20px;border-left:1px solid rgba(255,255,255,.1)}
+  .stats div:nth-child(n+3){border-top:1px solid rgba(255,255,255,.1)}
+  section{padding-top:76px}
+  .head{margin-bottom:28px}
+  .team{grid-template-columns:1fr;gap:12px}
+  .person{padding:20px 18px;display:grid;grid-template-columns:52px 1fr;column-gap:16px;align-items:start}
+  .avatar{width:52px;height:52px;border-radius:16px;font-size:18px;margin:0;grid-row:span 3}
+  .person p{margin-top:8px}
+  .how{padding:44px 22px;border-radius:22px;margin:0 -8px}
+  .principles,.contacts{grid-template-columns:1fr}
+  footer{margin-top:80px}
+}
+
 </style>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="wrap">
-  <svg class="logo" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#fff" fill-opacity=".14"/><path d="M18 46V18h6l16 18V18h6v28h-6L24 28v18z" fill="#fff"/></svg>
-  <b>Novix Teams</b>
-  <nav><a href="#products">Products</a><a href="#team">Team</a><a href="#how">How we work</a><a href="#contact">Contact</a></nav>
+  <a class="brand" href="#" aria-label="Novix Teams, back to top">
+    <svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff9a5c"/><stop offset="1" stop-color="#e0533a"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="#fff" fill-opacity=".08"/><rect x=".5" y=".5" width="63" height="63" rx="15.5" fill="none" stroke="#fff" stroke-opacity=".14"/><path d="M18 46V18h6.5l15 17.5V18H46v28h-6.5l-15-17.5V46z" fill="url(#lg)"/></svg>
+    Novix Teams
+  </a>
+  <nav aria-label="Main"><a href="#products">Products</a><a href="#team">Team</a><a href="#how">How we work</a><a class="cta" href="#contact">Contact</a></nav>
 </div></header>
 
 <div class="hero"><div class="wrap">
-  <h1>We build free browser games and tools that work the moment the page opens.</h1>
-  <p>Novix Teams is a small remote software team based in Vietnam. Each of our products is its own website with its own name, but the same five people design, build, test and look after all of them.</p>
-  <div class="facts"><span>5 people</span><span>Remote, based in Vietnam</span><span>8 products</span><span>No sign-up on any of them</span></div>
+  <span class="eyebrow"><i></i>Remote software team · based in Vietnam</span>
+  <h1>We build free browser games and tools that <em>work the moment the page opens.</em></h1>
+  <p class="sub">Novix Teams is a small remote software team based in Vietnam. Each of our products is its own website with its own name, but the same five people design, build, test and look after all of them.</p>
+  <div class="actions">
+    <a class="btn primary" href="#products">See our products <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M19 12l-7 7-7-7"/></svg></a>
+    <a class="btn ghost" href="#how">How we work</a>
+  </div>
+  <div class="stats">
+    <div><b>5</b><span>people on the team</span></div>
+    <div><b>8</b><span>products, all free</span></div>
+    <div><b>0</b><span>sign-ups needed, on any of them</span></div>
+    <div><b>Phone + PC</b><span>runs in the browser, no download</span></div>
+  </div>
 </div></div>
 
-<main class="wrap">
-<section id="products">
-  <h2>Our products</h2>
-  <p class="lead">Every product runs in the browser on phones and computers, with no download and no account needed. Most of them launched in late 2026, so they are young sites and we are still improving them every week.</p>
-  <div class="grid">
-    <div class="card prod"><span class="tag">Game</span><h3><a href="https://survivalangler.com/">Survival Angler</a></h3><small>Launched November 2026</small><p>A fishing survival game: read the water, land 64 species and 14 lake legends, and fish with up to 64 anglers on the same map.</p></div>
-    <div class="card prod"><span class="tag">Game</span><h3><a href="https://stagshot.com/">StagShot</a></h3><small>Launched December 2026</small><p>A 3D hunting game in the browser: deer, bow and duck hunting, solo or in online co-op rooms of up to 16 hunters.</p></div>
-    <div class="card prod"><span class="tag">Games</span><h3><a href="https://cozogames.com/">CozoGames</a></h3><small>Launched December 2026</small><p>Classic solitaire, card, board, logic and word games, with computer opponents at several levels and printable score sheets.</p></div>
-    <div class="card prod"><span class="tag">Calculators</span><h3><a href="https://trustymath.com/">TrustyMath</a></h3><small>Launched December 2026</small><p>Calculators for school, home projects, pay, health and money that show their working and cite official sources.</p></div>
-    <div class="card prod"><span class="tag">Tests &amp; tools</span><h3><a href="https://chancepop.com/">ChancePop</a></h3><small>Launched December 2026</small><p>Quick online tests and random tools: reaction time, typing, wheel spinner, coin flip and party games for groups.</p></div>
-    <div class="card prod"><span class="tag">Music tools</span><h3><a href="https://maestrokit.com/">MaestroKit</a></h3><small>Launched December 2026</small><p>Metronome, tuners, piano, drum machine, chord finder and ear training for musicians and students.</p></div>
-    <div class="card prod"><span class="tag">Tabletop RPG</span><h3><a href="https://rollguild.com/">RollGuild</a></h3><small>Launched December 2026</small><p>Tools for 5e players and game masters: a 3D dice roller, party rooms, an initiative tracker and generators.</p></div>
-    <div class="card prod"><span class="tag">Group tools</span><h3><a href="https://handsupboard.com/">Hands Up Board</a></h3><small>Launched December 2026</small><p>Sign-up sheets, potluck lists, seating charts and availability polls: one link for the whole group.</p></div>
+<main id="main" class="wrap">
+<section id="products" aria-labelledby="products-h">
+  <div class="head">
+    <div><p class="kicker">Products</p><h2 id="products-h">Eight sites, one small team</h2></div>
+    <p class="lead">Every product runs in the browser on phones and computers, with no download and no account needed.</p>
+  </div>
+  <div class="filters" role="group" aria-label="Filter products">
+    <button type="button" aria-pressed="true" data-f="all">All 8</button>
+    <button type="button" aria-pressed="false" data-f="game">Games</button>
+    <button type="button" aria-pressed="false" data-f="tool">Tools</button>
+  </div>
+  <div class="products">
+    <article class="prod" data-k="game"><div class="shot"><img src="img/sa.webp" width="800" height="500" alt="Survival Angler home page: a lake at dusk with the headline 'A fishing survival game'" loading="lazy" decoding="async"></div><div class="body"><div class="meta"><span class="tag game">Game</span><span class="date">Launched Nov 2026</span></div><h3><a href="https://survivalangler.com/">Survival Angler</a></h3><p>A fishing survival game: read the water, land 64 species and 14 lake legends, and fish with up to 64 anglers on the same map.</p><span class="visit">survivalangler.com <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></article>
+    <article class="prod" data-k="game"><div class="shot"><img src="img/ss.webp" width="800" height="500" alt="StagShot home page: a deer in a forest with the headline 'Free online hunting game'" loading="lazy" decoding="async"></div><div class="body"><div class="meta"><span class="tag game">Game</span><span class="date">Launched Dec 2026</span></div><h3><a href="https://stagshot.com/">StagShot</a></h3><p>A 3D hunting game in the browser: deer, bow and duck hunting, solo or in online co-op rooms of up to 16 hunters.</p><span class="visit">stagshot.com <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></article>
+    <article class="prod" data-k="game"><div class="shot"><img src="img/cozo.webp" width="800" height="500" alt="CozoGames home page with daily Klondike, Sudoku and Mahjong challenges" loading="lazy" decoding="async"></div><div class="body"><div class="meta"><span class="tag game">Games</span><span class="date">Launched Dec 2026</span></div><h3><a href="https://cozogames.com/">CozoGames</a></h3><p>Classic solitaire, card, board, logic and word games, with computer opponents at several levels and printable score sheets.</p><span class="visit">cozogames.com <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></article>
+    <article class="prod" data-k="tool"><div class="shot"><img src="img/tm.webp" width="800" height="500" alt="TrustyMath home page: 'Calculators that show their work' next to a concrete calculator" loading="lazy" decoding="async"></div><div class="body"><div class="meta"><span class="tag tool">Calculators</span><span class="date">Launched Dec 2026</span></div><h3><a href="https://trustymath.com/">TrustyMath</a></h3><p>Calculators for school, home projects, pay, health and money that show their working and cite official sources.</p><span class="visit">trustymath.com <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></article>
+    <article class="prod" data-k="tool"><div class="shot"><img src="img/cp.webp" width="800" height="500" alt="ChancePop home page: 'Fun tests and random tools' with a spinning wheel" loading="lazy" decoding="async"></div><div class="body"><div class="meta"><span class="tag tool">Tests &amp; tools</span><span class="date">Launched Dec 2026</span></div><h3><a href="https://chancepop.com/">ChancePop</a></h3><p>Quick online tests and random tools: reaction time, typing, wheel spinner, coin flip and party games for groups.</p><span class="visit">chancepop.com <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></article>
+    <article class="prod" data-k="tool"><div class="shot"><img src="img/mk.webp" width="800" height="500" alt="MaestroKit home page: 'Free online music tools for everyday practice' with a tuner and piano" loading="lazy" decoding="async"></div><div class="body"><div class="meta"><span class="tag tool">Music tools</span><span class="date">Launched Dec 2026</span></div><h3><a href="https://maestrokit.com/">MaestroKit</a></h3><p>Metronome, tuners, piano, drum machine, chord finder and ear training for musicians and students.</p><span class="visit">maestrokit.com <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></article>
+    <article class="prod" data-k="tool"><div class="shot"><img src="img/rg.webp" width="800" height="500" alt="RollGuild home page: 'Free tools for your tabletop RPG table' with 3D dice" loading="lazy" decoding="async"></div><div class="body"><div class="meta"><span class="tag tool">Tabletop RPG</span><span class="date">Launched Dec 2026</span></div><h3><a href="https://rollguild.com/">RollGuild</a></h3><p>Tools for 5e players and game masters: a 3D dice roller, party rooms, an initiative tracker and generators.</p><span class="visit">rollguild.com <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></article>
+    <article class="prod" data-k="tool"><div class="shot"><img src="img/hub.webp" width="800" height="500" alt="Hands Up Board home page: 'One link for the whole group' with a seating chart" loading="lazy" decoding="async"></div><div class="body"><div class="meta"><span class="tag tool">Group tools</span><span class="date">Launched Dec 2026</span></div><h3><a href="https://handsupboard.com/">Hands Up Board</a></h3><p>Sign-up sheets, potluck lists, seating charts and availability polls: one link for the whole group.</p><span class="visit">handsupboard.com <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></article>
+  </div>
+  <p class="note"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 8v5M12 16.5v.01"/></svg>Most of our products launched in late 2026, so they are young sites and we are still improving them every week.</p>
+</section>
+
+<section id="team" aria-labelledby="team-h">
+  <div class="head">
+    <div><p class="kicker">Team</p><h2 id="team-h">Five people, working remotely</h2></div>
+    <p class="lead">We use first names and an initial on our sites, and illustrated avatars instead of photos.</p>
+  </div>
+  <div class="team">
+    <div class="person"><div class="avatar" style="--c:#1e3a6e;background:linear-gradient(140deg,#3a5f9e,#1e3a6e)" aria-hidden="true">MT</div><h3>Minh T.</h3><span class="role">Team lead</span><p>Decides what we build next and gives the final yes before anything goes live.</p></div>
+    <div class="person"><div class="avatar" style="--c:#e0533a;background:linear-gradient(140deg,#ff9a5c,#e0533a)" aria-hidden="true">LP</div><h3>Lan P.</h3><span class="role">Content &amp; community</span><p>Edits the guides and help text, checks sources and dates, handles corrections and runs our community channels.</p></div>
+    <div class="person"><div class="avatar" style="--c:#1f7a5c;background:linear-gradient(140deg,#3fb98d,#1f7a5c)" aria-hidden="true">KN</div><h3>Khoa N.</h3><span class="role">Developer · games</span><p>Builds our games and their online rooms.</p></div>
+    <div class="person"><div class="avatar" style="--c:#5b3fa6;background:linear-gradient(140deg,#9a7ae0,#5b3fa6)" aria-hidden="true">HL</div><h3>Huy L.</h3><span class="role">Developer · tools</span><p>Builds the calculators, tests and music tools, and the automated tests behind them.</p></div>
+    <div class="person"><div class="avatar" style="--c:#2563b0;background:linear-gradient(140deg,#5aa3ec,#2563b0)" aria-hidden="true">DV</div><h3>Duc V.</h3><span class="role">Developer · web apps &amp; servers</span><p>Builds the group and tabletop apps, and keeps the servers running.</p></div>
   </div>
 </section>
 
-<section id="team">
-  <h2>The team</h2>
-  <p class="lead">Five people, working remotely. We use first names and an initial on our sites, and illustrated avatars instead of photos.</p>
-  <div class="grid team">
-    <div class="card person"><svg width="56" height="56" viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="28" fill="#233a5e"/><text x="28" y="35" text-anchor="middle" font-size="20" font-weight="700" fill="#fff" font-family="system-ui">MT</text></svg><div><h3>Minh T.</h3><div class="role">Team lead</div><p>Decides what we build next and gives the final yes before anything goes live.</p></div></div>
-    <div class="card person"><svg width="56" height="56" viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="28" fill="#e8743b"/><text x="28" y="35" text-anchor="middle" font-size="20" font-weight="700" fill="#fff" font-family="system-ui">LP</text></svg><div><h3>Lan P.</h3><div class="role">Content &amp; community</div><p>Edits the guides and help text, checks sources and dates, handles corrections and runs our community channels.</p></div></div>
-    <div class="card person"><svg width="56" height="56" viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="28" fill="#2e8b6e"/><text x="28" y="35" text-anchor="middle" font-size="20" font-weight="700" fill="#fff" font-family="system-ui">KN</text></svg><div><h3>Khoa N.</h3><div class="role">Developer · games</div><p>Builds our games and their online rooms.</p></div></div>
-    <div class="card person"><svg width="56" height="56" viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="28" fill="#7a5bb5"/><text x="28" y="35" text-anchor="middle" font-size="20" font-weight="700" fill="#fff" font-family="system-ui">HL</text></svg><div><h3>Huy L.</h3><div class="role">Developer · tools</div><p>Builds the calculators, tests and music tools, and the automated tests behind them.</p></div></div>
-    <div class="card person"><svg width="56" height="56" viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="28" fill="#3b7dc4"/><text x="28" y="35" text-anchor="middle" font-size="20" font-weight="700" fill="#fff" font-family="system-ui">DV</text></svg><div><h3>Duc V.</h3><div class="role">Developer · web apps &amp; servers</div><p>Builds the group and tabletop apps, and keeps the servers running.</p></div></div>
+<section id="how" aria-labelledby="how-h">
+  <div class="how">
+    <div class="head">
+      <div><p class="kicker">How we work</p><h2 id="how-h">Honest about how our sites are made</h2></div>
+      <p class="lead">Five people cannot hand-write hundreds of pages, so we want to be clear about how our sites are made.</p>
+    </div>
+    <div class="principles">
+      <div><div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg></div><h3>We use AI assistants</h3><p>We use AI coding and writing assistants to help write code and first drafts of help text and guides. People on the team decide what to build, set the rules and numbers, and decide what is published.</p></div>
+      <div><div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3 8-8"/><path d="M20 12v6a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h9"/></svg></div><h3>Everything is tested</h3><p>Formulas, game rules and limits are covered by automated tests, and pages are checked in a real browser with screenshots before they go live. A page cannot be published while its tests fail.</p></div>
+      <div><div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg></div><h3>Sources are named</h3><p>Pages about money, tax, health or official rules cite the official source and show the date they were last checked. We are software developers, not accountants, doctors or lawyers, and our pages say so.</p></div>
+      <div><div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><h3>What we never do</h3><ul><li>Invent experts, reviewers, testimonials or ratings.</li><li>Claim tests or devices we did not use.</li><li>Change a page's date without changing the page.</li></ul></div>
+    </div>
   </div>
 </section>
 
-<section id="how">
-  <h2>How we work</h2>
-  <p class="lead">Five people cannot hand-write hundreds of pages, so we want to be clear about how our sites are made.</p>
-  <div class="cols">
-    <div class="card"><h3>We use AI assistants</h3><p>We use AI coding and writing assistants to help write code and first drafts of help text and guides. People on the team decide what to build, set the rules and numbers, and decide what is published.</p></div>
-    <div class="card"><h3>Everything is tested</h3><p>Formulas, game rules and limits are covered by automated tests, and pages are checked in a real browser with screenshots before they go live. A page cannot be published while its tests fail.</p></div>
-    <div class="card"><h3>Sources are named</h3><p>Pages about money, tax, health or official rules cite the official source and show the date they were last checked. We are software developers, not accountants, doctors or lawyers, and our pages say so.</p></div>
-    <div class="card"><h3>What we never do</h3><ul><li>Invent experts, reviewers, testimonials or ratings.</li><li>Claim tests or devices we did not use.</li><li>Change a page's date without changing the page.</li></ul></div>
+<section id="contact" aria-labelledby="contact-h">
+  <div class="head">
+    <div><p class="kicker">Contact</p><h2 id="contact-h">Talk to the person who works on it</h2></div>
+    <p class="lead">Each product has its own contact page, so your message reaches the person who works on it. If you find a mistake, tell us there and we will fix it.</p>
   </div>
-</section>
-
-<section id="contact">
-  <h2>Contact</h2>
-  <p class="lead">Each product has its own contact page, so your message reaches the person who works on it. If you find a mistake, tell us there and we will fix it.</p>
-  <table>
-    <tr><th>Product</th><th>Contact</th></tr>
-    <tr><td>Survival Angler</td><td><a href="https://survivalangler.com/contact/">survivalangler.com/contact</a></td></tr>
-    <tr><td>StagShot</td><td><a href="mailto:support@stagshot.com">support@stagshot.com</a></td></tr>
-    <tr><td>CozoGames</td><td><a href="https://cozogames.com/contact/">cozogames.com/contact</a></td></tr>
-    <tr><td>TrustyMath</td><td><a href="https://trustymath.com/contact/">trustymath.com/contact</a></td></tr>
-    <tr><td>ChancePop</td><td><a href="https://chancepop.com/contact/">chancepop.com/contact</a></td></tr>
-    <tr><td>MaestroKit</td><td><a href="https://maestrokit.com/contact/">maestrokit.com/contact</a></td></tr>
-    <tr><td>RollGuild</td><td><a href="https://rollguild.com/contact/">rollguild.com/contact</a></td></tr>
-    <tr><td>Hands Up Board</td><td><a href="https://handsupboard.com/contact/">handsupboard.com/contact</a></td></tr>
-  </table>
+  <div class="contacts">
+    <a href="https://survivalangler.com/contact/"><span><b>Survival Angler</b><small>survivalangler.com/contact</small></span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+    <a href="mailto:support@stagshot.com"><span><b>StagShot</b><small>support@stagshot.com</small></span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+    <a href="https://cozogames.com/contact/"><span><b>CozoGames</b><small>cozogames.com/contact</small></span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+    <a href="https://trustymath.com/contact/"><span><b>TrustyMath</b><small>trustymath.com/contact</small></span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+    <a href="https://chancepop.com/contact/"><span><b>ChancePop</b><small>chancepop.com/contact</small></span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+    <a href="https://maestrokit.com/contact/"><span><b>MaestroKit</b><small>maestrokit.com/contact</small></span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+    <a href="https://rollguild.com/contact/"><span><b>RollGuild</b><small>rollguild.com/contact</small></span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+    <a href="https://handsupboard.com/contact/"><span><b>Hands Up Board</b><small>handsupboard.com/contact</small></span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+  </div>
 </section>
 </main>
 
-<footer><div class="wrap">© 2026 Novix Teams · Remote team based in Vietnam · This page was last updated on 30 December 2026.</div></footer>
+<footer><div class="wrap">
+  <a class="brand" href="#"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#0b1324"/><path d="M18 46V18h6.5l15 17.5V18H46v28h-6.5l-15-17.5V46z" fill="url(#lg)"/></svg>Novix Teams</a>
+  <span>© 2026 Novix Teams · Remote team based in Vietnam · Last updated 31 December 2026</span>
+</div></footer>
+
+<script>
+document.querySelectorAll('.filters button').forEach(function(b){
+  b.addEventListener('click',function(){
+    var f=b.dataset.f;
+    document.querySelectorAll('.filters button').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});
+    document.querySelectorAll('.prod').forEach(function(p){p.hidden=!(f==='all'||p.dataset.k===f)});
+  });
+});
+</script>
 </body>
 </html>
